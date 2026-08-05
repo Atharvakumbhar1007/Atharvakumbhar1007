@@ -98,14 +98,6 @@
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Atharvakumbhar1007&theme=github_dark" />
-</p>
-
----
-
 ## Connect With Me
 
  Email: atharvakumbhar631@gmail.com

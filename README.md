@@ -439,62 +439,103 @@ flowchart TD
 
 ---
 
+<!-- ================= GITHUB STATISTICS ================= -->
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Atharvakumbhar1007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Statistics"/>
+<a href="https://github.com/Atharvakumbhar1007">
+  <img width="100%" src="https://gitshine.com/card/Atharvakumbhar1007?theme=tokyo-night" alt="GitHub Statistics"/>
+</a>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharvakumbhar1007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Programming Languages"/>
+<br/>
 
-</div>
+<img width="48%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=compact&theme=tokyo-night" alt="GitHub Contribution Streak"/>
 
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Atharvakumbhar1007&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+<img width="48%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=languages&theme=tokyo-night" alt="Most Used Programming Languages"/>
 
 </div>
 
 ---
+
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Atharvakumbhar1007&bg_color=0D1117&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+<img width="100%" src="https://gitshine.com/graph?username=Atharvakumbhar1007&bg_color=0D1117&color=00D9FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&radius=10" alt="GitHub Contribution Activity Graph"/>
 
 </div>
 
-[View my actual GitHub contribution history](https://github.com/Atharvakumbhar1007)
-
 ---
+
+<!-- ================= GITHUB TROPHIES ================= -->
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Atharvakumbhar1007&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15&margin-h=15" alt="GitHub Profile Trophies"/>
+<a href="https://github.com/Atharvakumbhar1007">
+  <img width="100%" src="https://gitshine.com/trophy?username=Atharvakumbhar1007&theme=tokyonight&column=4&row=2&margin-w=10&margin-h=10&no-frame=true" alt="GitHub Profile Trophies"/>
+</a>
 
 </div>
 
 ---
 
+<!-- ================= PROFILE SUMMARY ================= -->
+
 ## 📉 GitHub Profile Summary
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Atharvakumbhar1007&theme=tokyonight" alt="GitHub Profile Summary"/>
+<img width="100%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=wrapped&theme=tokyo-night" alt="GitHub Annual Profile Summary"/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Atharvakumbhar1007&theme=tokyonight" alt="Repositories Per Language"/>
+<br/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Atharvakumbhar1007&theme=tokyonight" alt="Most Commit Languages"/>
+<img width="48%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=week&theme=tokyo-night" alt="Weekly Coding Activity"/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Atharvakumbhar1007&theme=tokyonight" alt="Profile Statistics"/>
+<img width="48%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=repos&theme=tokyo-night" alt="Top GitHub Repositories"/>
 
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Atharvakumbhar1007&theme=tokyonight&utcOffset=5.5" alt="Contribution Times"/>
+<br/>
+
+<img width="100%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=years&theme=tokyo-night" alt="Yearly Contribution Summary"/>
 
 </div>
 
+---
+
+<!-- ================= 3D CONTRIBUTIONS ================= -->
+
+## 🌐 3D Contribution Graph
+
+<div align="center">
+
+<img width="100%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=city&theme=tokyo-night" alt="3D GitHub Contribution Graph"/>
+
+</div>
+
+---
+
+<!-- ================= SNAKE ANIMATION ================= -->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://gitshine.com/card/Atharvakumbhar1007?layout=snake&theme=tokyo-night" alt="Animated GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+[![GitHub Profile](https://img.shields.io/badge/View_Complete_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atharvakumbhar1007)
+
+</div>
 <!--
 CONTRIBUTION SNAKE:
 Activate the following section by removing the comment

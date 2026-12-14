@@ -624,11 +624,15 @@ Explore my [developer portfolio](https://atharvakumbhar1007.github.io/Atharva-Po
 
 ---
 
-## 💼 Career Opportunities
+## 💼 Open to Work
 
 <div align="center">
 
-![Open to Work](https://img.shields.io/badge/OPEN_TO_WORK-00C853?style=for-the-badge)
+**Software Engineer | Full Stack Developer | AI Developer**
+
+[![Hire Me](https://img.shields.io/badge/Hire_Me-00C853?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-kumbhar-749724264)
+[![Email Me](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=atharvakumbhar631@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://atharva-portfolio-sable.vercel.app/)
 
 </div>
 
@@ -643,34 +647,6 @@ I am interested in early-career opportunities in:
 - AI Engineering
 
 I am passionate about creating practical technology solutions, contributing to innovative projects and continuously developing my technical skills.
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://atharvakumbhar1007.github.io/Atharva-Portfolio/">
-<img src="https://img.shields.io/badge/Personal_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-
-<a href="https://www.linkedin.com/in/atharva-kumbhar-749724264">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:atharvakumbhar631@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<a href="https://github.com/Atharvakumbhar1007">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-**Let's collaborate, innovate and build intelligent software.**
-
-</div>
 
 ---
 
